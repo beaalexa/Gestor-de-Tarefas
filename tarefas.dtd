@@ -1,0 +1,8 @@
+<!ELEMENT tarefas (tarefa+)>
+        <!ELEMENT tarefa (titulo, descricao, dataCriacao, prioridade, estado)>
+        <!ELEMENT titulo (#PCDATA)>
+        <!ELEMENT descricao (#PCDATA)>
+        <!ELEMENT dataCriacao (#PCDATA)>
+        <!ELEMENT prioridade (#PCDATA)>
+        <!ELEMENT estado (#PCDATA)>
+
